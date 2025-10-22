@@ -16,7 +16,7 @@ public class HomePageTest extends BaseTest {
 		return ExcelUtilis.getExcelData(excelPath, "SearchData");
 	}
 	
-	@Test(dataProvider = "trainData")
+	@Test(dataProvider = "trainData", timeOut = 6000)
 	public void verifySearchTrain(String from, String to, String date) throws InterruptedException
 	{
 		HomePage home = new HomePage(driver);
